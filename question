@@ -1,0 +1,23 @@
+1. HTML structure:
+<html>
+<body>
+<img src="minion.jpg" alt="Minion">
+<h1>Will you be my Valentine?</h1>
+<button id="yes">Yes</button>
+<button id="no">No</button>
+<div id="fireworks"></div>
+</body>
+</html>
+
+2. JS for moving "No" button:
+document.getElementById('no').addEventListener('mouseover', () => {
+  const btn = document.getElementById('no');
+  http://btn.style.position = 'absolute';
+  http://btn.style.left = Math.random() * window.innerWidth + 'px';
+  http://btn.style.top = Math.random() * window.innerHeight + 'px';
+});
+
+3. JS for fireworks on "Yes" (use canvas or library; simple alert for demo):
+document.getElementById('yes').addEventListener('click', () => {
+  alert('Yay! Fireworks exploding! 🎆'); // Replace with particles.js
+});
